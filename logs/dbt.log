@@ -1,0 +1,69 @@
+[0m22:44:49.460715 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002255A8AD810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002255A8AF350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002255A8AF210>]}
+
+
+============================== 22:44:49.466521 | ea9d177e-44be-4092-a645-a29d6f22d614 ==============================
+[0m22:44:49.466521 [info ] [MainThread]: Running with dbt=1.11.3
+[0m22:44:49.467519 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ledat\\.dbt', 'invocation_command': 'dbt init dbt_youtube', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:44:49.483519 [debug] [MainThread]: Starter project path: C:\Users\ledat\AppData\Local\Programs\Python\Python311\Lib\site-packages\dbt\include\starter_project
+[0m22:44:49.534493 [info ] [MainThread]: 
+Your new dbt project "dbt_youtube" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m22:44:49.535489 [info ] [MainThread]: Setting up your profile.
+[0m22:46:17.337110 [info ] [MainThread]: Profile dbt_youtube written to C:\Users\ledat\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m22:46:17.338109 [debug] [MainThread]: Command `dbt init` succeeded at 22:46:17.337110 after 87.97 seconds
+[0m22:46:17.338109 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022553C4F610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002255A76F110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002255A76F050>]}
+[0m22:46:17.338109 [debug] [MainThread]: Flushing usage events
+[0m22:46:19.007038 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:30:39.612438 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017BDAB4EA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017BDAB101D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017BDAAE4490>]}
+
+
+============================== 22:30:39.617433 | 00486f4c-d611-4554-9fb1-060882608e9d ==============================
+[0m22:30:39.617433 [info ] [MainThread]: Running with dbt=1.11.3
+[0m22:30:39.619431 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\ledat\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:30:39.646954 [info ] [MainThread]: dbt version: 1.11.3
+[0m22:30:39.647956 [info ] [MainThread]: python version: 3.11.0
+[0m22:30:39.647956 [info ] [MainThread]: python path: C:\Users\ledat\AppData\Local\Programs\Python\Python311\python.exe
+[0m22:30:39.649350 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m22:30:39.860075 [info ] [MainThread]: Using profiles dir at C:\Users\ledat\.dbt
+[0m22:30:39.861072 [info ] [MainThread]: Using profiles.yml file at C:\Users\ledat\.dbt\profiles.yml
+[0m22:30:39.861072 [info ] [MainThread]: Using dbt_project.yml file at D:\mrsiro_analysis\dbt_project.yml
+[0m22:30:39.862328 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m22:30:39.863338 [debug] [MainThread]: Command `dbt debug` failed at 22:30:39.863338 after 0.36 seconds
+[0m22:30:39.863338 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017BDAAD66D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017BDAB501D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017BD409DED0>]}
+[0m22:30:39.864335 [debug] [MainThread]: Flushing usage events
+[0m22:30:41.622830 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:35:28.204553 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001715ABE6950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001715AC46F90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001715AC46ED0>]}
+
+
+============================== 22:35:28.209554 | b30b0343-afd7-4eb9-8694-70be500f5e4a ==============================
+[0m22:35:28.209554 [info ] [MainThread]: Running with dbt=1.11.3
+[0m22:35:28.209554 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ledat\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:35:28.226666 [info ] [MainThread]: dbt version: 1.11.3
+[0m22:35:28.227666 [info ] [MainThread]: python version: 3.11.0
+[0m22:35:28.227666 [info ] [MainThread]: python path: C:\Users\ledat\AppData\Local\Programs\Python\Python311\python.exe
+[0m22:35:28.229088 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m22:35:28.276148 [info ] [MainThread]: Using profiles dir at C:\Users\ledat\.dbt
+[0m22:35:28.277237 [info ] [MainThread]: Using profiles.yml file at C:\Users\ledat\.dbt\profiles.yml
+[0m22:35:28.277773 [info ] [MainThread]: Using dbt_project.yml file at D:\mrsiro_analysis\dbt_project.yml
+[0m22:35:28.277773 [error] [MainThread]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m22:35:28.278778 [debug] [MainThread]: Command `dbt debug` failed at 22:35:28.278778 after 0.17 seconds
+[0m22:35:28.279781 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001715AC52250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001715AC51450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000171541FDED0>]}
+[0m22:35:28.280779 [debug] [MainThread]: Flushing usage events
+[0m22:35:29.640985 [debug] [MainThread]: An error was encountered while trying to flush usage events

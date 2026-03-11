@@ -1,0 +1,54 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: youtube_dw_postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: "123456"
+      POSTGRES_DB: youtube_dw
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/init:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d youtube_dw"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  airflow:
+    build:
+      context: ./dbt_youtube_dag
+    container_name: airflow
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__CORE__FERNET_KEY: "xU9bQWZ4LkRBTl9mYWtlX2Zlcm5ldF9rZXk="
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+      AIRFLOW_CONN_POSTGRES_DBT: "postgresql://postgres:123456@postgres:5432/youtube_dw"
+    volumes:
+      - ./dbt_youtube_dag/dags:/opt/airflow/dags
+      - ./dbt_youtube:/opt/airflow/dbt/dbt_youtube
+    ports:
+      - "8080:8080"
+
+    command: >
+      bash -c "
+      airflow db init &&
+      airflow users create
+        --username admin
+        --firstname Admin
+        --lastname User
+        --role Admin
+        --email admin@example.com
+        --password admin || true &&
+      airflow webserver -p 8080 &
+      airflow scheduler
+      "
+
+volumes:
+  postgres_data:
+
